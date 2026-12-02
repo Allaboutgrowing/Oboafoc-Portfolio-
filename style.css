@@ -1,1 +1,334 @@
-
+/* =========================================
+   OBOAFOC TALKSHOW
+   PREMIUM DIGITAL PORTFOLIO
+   DESIGNED BY YAXO-SYSTEMS
+========================================= */
+/* 1. DESIGN SYSTEM */
+:root {
+    --ink: #111522;
+    --deep: #10131f;
+    --paper: #f5f3ee;
+    --accent: #d9a84f;
+    --muted: #777d8c;
+    --line: rgba(17, 21, 34, 0.13);
+}
+/* 2. GLOBAL RESET */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+body {
+    font-family: "DM Sans", sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.6;
+}
+a {
+    color: inherit;
+    text-decoration: none;
+}
+/* 3. ANNOUNCEMENT */
+.announcement {
+    background: var(--accent);
+    color: #171923;
+    text-align: center;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2.1px;
+    padding: 9px 15px;
+}
+/* 4. HEADER */
+.site-header {
+    height: 82px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--paper);
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    border-bottom: 1px solid var(--line);
+}
+/* BRAND */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.brand-mark {
+    font-family: "Playfair Display", serif;
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -3px;
+}
+.brand-mark span {
+    color: var(--accent);
+}
+.brand-name {
+    font-size: 11px;
+    letter-spacing: 1.7px;
+    font-weight: 500;
+}
+.brand-name b {
+    font-weight: 700;
+}
+/* NAVIGATION */
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 34px;
+    font-size: 12px;
+    font-weight: 600;
+}
+.nav > a:not(.nav-cta) {
+    color: #555b68;
+}
+.nav > a:hover {
+    color: #b17d2b;
+    transition: 0.3s;
+}
+.nav-cta {
+    background: var(--ink);
+    color: white;
+    padding: 13px 19px;
+    border-radius: 2px;
+}
+.nav-cta span {
+    color: var(--accent);
+    margin-left: 8px;
+}
+.menu-toggle {
+    display: none;
+    background: none;
+    border: 0;
+    font-size: 24px;
+}
+/* 5. HERO SECTION */
+.hero {
+    min-height: 650px;
+    background: var(--deep);
+    color: white;
+    padding: 85px 10% 75px;
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    align-items: center;
+    gap: 7%;
+    position: relative;
+    overflow: hidden;
+}
+.hero-glow {
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        rgba(217, 168, 79, 0.13),
+        transparent 68%
+    );
+    right: 10%;
+    top: 10%;
+    pointer-events: none;
+}
+/* HERO TEXT */
+.hero-copy,
+.hero-visual {
+    position: relative;
+    z-index: 1;
+}
+.eyebrow,
+.section-kicker {
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    color: #b98535;
+}
+.eyebrow {
+    color: #e0b765;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.eyebrow span {
+    height: 1px;
+    width: 28px;
+    background: var(--accent);
+}
+/* HEADINGS */
+h1,
+h2 {
+    font-family: "Playfair Display", serif;
+    font-weight: 700;
+    letter-spacing: -1.8px;
+    line-height: 1.08;
+}
+h1 {
+    font-size: clamp(48px, 5.8vw, 76px);
+    margin: 27px 0 23px;
+}
+h1 em,
+h2 em {
+    font-weight: 600;
+    color: var(--accent);
+}
+.hero-text {
+    max-width: 470px;
+    color: #b5b9c4;
+    font-size: 15px;
+    line-height: 1.9;
+}
+/* HERO BUTTONS */
+.hero-actions {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    margin-top: 35px;
+}
+.button {
+    display: inline-flex;
+    align-items: center;
+    gap: 25px;
+    padding: 16px 21px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    transition: 0.2s;
+}
+.button:hover {
+    transform: translateY(-3px);
+}
+.button-primary {
+    background: var(--accent);
+    color: #171923;
+}
+.button span {
+    font-size: 17px;
+}
+.text-link {
+    font-size: 11px;
+    color: #d0d2d9;
+}
+.text-link span {
+    color: var(--accent);
+    margin-left: 7px;
+}
+/* HERO NOTE */
+.hero-note {
+    font-size: 10px;
+    color: #a9adba;
+    margin-top: 58px;
+    letter-spacing: 0.3px;
+}
+.pulse,
+.live-dot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    background: #80c69b;
+    border-radius: 50%;
+    margin-right: 9px;
+    box-shadow: 0 0 0 4px rgba(128, 198, 155, 0.12);
+}
+/* 6. HERO IMAGE AREA */
+.hero-visual {
+    max-width: 430px;
+    justify-self: end;
+    width: 100%;
+    padding: 15px 20px 30px;
+}
+.portrait-frame {
+    height: 440px;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    padding: 12px;
+    position: relative;
+}
+.portrait-placeholder {
+    height: 100%;
+    background: linear-gradient(
+        145deg,
+        #34394a,
+        #202433 60%,
+        #51402b
+    );
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #d7d8dc;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+.portrait-placeholder:before,
+.portrait-placeholder:after {
+    content: "";
+    position: absolute;
+    border: 1px solid rgba(217, 168, 79, 0.22);
+    border-radius: 50%;
+    width: 300px;
+    height: 300px;
+}
+.portrait-placeholder:after {
+    width: 220px;
+    height: 220px;
+}
+.placeholder-icon {
+    font-family: "Playfair Display", serif;
+    font-size: 78px;
+    color: rgba(255, 255, 255, 0.2);
+    letter-spacing: -8px;
+}
+.portrait-placeholder > span {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #f1c77c;
+    margin-top: 10px;
+}
+.portrait-placeholder small {
+    font-size: 9px;
+    color: #b9bdc7;
+    margin-top: 5px;
+}
+.image-caption {
+    position: absolute;
+    bottom: 24px;
+    left: 25px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 8px;
+    letter-spacing: 1.7px;
+    color: #d5d6dd;
+}
+.caption-line {
+    height: 1px;
+    width: 25px;
+    background: var(--accent);
+}
+/* FLOATING CARD */
+.floating-card {
+    position: absolute;
+    left: -22px;
+    bottom: 80px;
+    background: #f6f3ed;
+    color: var(--ink);
+    padding: 16px 19px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 15px 40px #0005;
+}
+.floating-card b {
+    display: block;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+}
+.floating-card small {
+    font-size: 9px;
+    color: #747987;
+}
