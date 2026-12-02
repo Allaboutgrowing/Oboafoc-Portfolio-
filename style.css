@@ -332,3 +332,419 @@ h2 em {
     font-size: 9px;
     color: #747987;
 }
+/* =========================================
+   7. BRAND TICKER
+========================================= */
+.ticker {
+    overflow: hidden;
+    background: var(--accent);
+    padding: 14px 0;
+    white-space: nowrap;
+    color: #22232b;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-align: center;
+}
+.ticker i {
+    font-style: normal;
+    padding: 0 22px;
+    font-size: 14px;
+}
+/* =========================================
+   8. GENERAL SECTIONS
+========================================= */
+.section {
+    padding: 110px 10%;
+}
+.section h2 {
+    font-size: clamp(39px, 4.5vw, 58px);
+}
+/* =========================================
+   9. ABOUT SECTION
+========================================= */
+.about-grid,
+.partnership-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12%;
+    margin-top: 34px;
+}
+.about-copy {
+    padding-top: 5px;
+}
+.lead {
+    font-family: "Playfair Display", serif;
+    font-size: 21px;
+    line-height: 1.55;
+    color: #272b38;
+}
+.about-copy > p:not(.lead),
+.partnership-copy > p:not(.lead) {
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 2;
+    margin-top: 17px;
+}
+.underlined-link {
+    display: inline-block;
+    margin-top: 28px;
+    padding-bottom: 7px;
+    border-bottom: 1px solid var(--accent);
+    font-size: 11px;
+    font-weight: 700;
+}
+.underlined-link span {
+    color: #b98535;
+    margin-left: 15px;
+}
+/* =========================================
+   10. CONTENT SECTION
+========================================= */
+.content-section {
+    background: #ebe9e3;
+}
+.section-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 40px;
+}
+.section-heading > p {
+    max-width: 300px;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.9;
+    padding-bottom: 6px;
+}
+.section-heading h2 {
+    margin-top: 25px;
+}
+/* CONTENT CARDS */
+.content-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-top: 54px;
+}
+.content-card {
+    min-height: 310px;
+    padding: 26px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+    color: white;
+}
+.card-one {
+    background: #20283a;
+}
+.card-two {
+    background: #3a3029;
+}
+.card-three {
+    background: #263c39;
+}
+.card-number {
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: #d9b36d;
+}
+.card-symbol {
+    position: absolute;
+    right: 25px;
+    top: 32px;
+    font-size: 45px;
+    color: rgba(255, 255, 255, 0.14);
+}
+.card-label {
+    font-size: 8px;
+    letter-spacing: 1.7px;
+    color: #d9b36d;
+}
+.content-card h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 25px;
+    margin: 8px 0;
+}
+.content-card p {
+    font-size: 11px;
+    color: #c1c4cc;
+    line-height: 1.8;
+    max-width: 240px;
+}
+/* =========================================
+   11. AUDIENCE & REACH
+========================================= */
+.impact-band {
+    background: var(--deep);
+    color: white;
+    padding: 90px 10%;
+}
+.impact-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px 12%;
+    align-items: end;
+}
+.light {
+    color: #d9b36d;
+}
+.impact-band h2 {
+    font-size: clamp(40px, 4.5vw, 58px);
+    margin-top: 25px;
+}
+.impact-inner > p {
+    color: #b4b8c3;
+    font-size: 13px;
+    line-height: 2;
+}
+/* STATISTICS */
+.metrics {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    border-top: 1px solid #ffffff26;
+    margin-top: 38px;
+    padding-top: 28px;
+}
+.metrics div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.metrics strong {
+    font-family: "Playfair Display", serif;
+    font-size: 35px;
+    color: var(--accent);
+}
+.metrics span,
+.metrics-note {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    color: #aeb2bd;
+}
+.metrics-note {
+    grid-column: 1 / -1;
+    letter-spacing: 0.3px;
+    margin-top: -15px;
+}
+/* =========================================
+   12. PARTNERSHIPS
+========================================= */
+.partnership-section {
+    background: var(--paper);
+}
+.partnership-grid {
+    margin-top: 34px;
+}
+.partnership-copy .button {
+    margin-top: 27px;
+}
+.button-dark {
+    background: var(--ink);
+    color: white;
+}
+.button-dark span {
+    color: var(--accent);
+}
+/* =========================================
+   13. CONTACT SECTION
+========================================= */
+.contact-section {
+    background: #171b29;
+    color: white;
+    padding: 80px 10% 28px;
+}
+.contact-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.contact-orbit {
+    font-family: "Playfair Display", serif;
+    font-size: 26px;
+    letter-spacing: -3px;
+    border: 1px solid #ffffff35;
+    border-radius: 50%;
+    width: 64px;
+    height: 64px;
+    display: grid;
+    place-items: center;
+}
+.contact-orbit span {
+    color: var(--accent);
+}
+.contact-section h2 {
+    font-size: clamp(46px, 6vw, 72px);
+    margin-top: 50px;
+}
+.contact-section > p {
+    font-size: 13px;
+    color: #b4b8c3;
+    max-width: 430px;
+    margin: 22px 0 28px;
+    line-height: 1.9;
+}
+/* CONTACT FOOTER */
+.contact-bottom {
+    border-top: 1px solid #ffffff25;
+    margin-top: 90px;
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 8px;
+    letter-spacing: 1.4px;
+    color: #aeb2bd;
+}
+/* =========================================
+   14. MAIN FOOTER
+========================================= */
+.footer {
+    padding: 15px 10%;
+    display: flex;
+    justify-content: space-between;
+    font-size: 9px;
+    color: #818694;
+    background: #0e111b;
+}
+.footer b {
+    color: #d9b36d;
+}
+/* =========================================
+   15. TABLET RESPONSIVENESS
+========================================= */
+@media (max-width: 800px) {
+    .site-header {
+        height: 70px;
+        padding: 0 6%;
+    }
+    .menu-toggle {
+        display: block;
+        color: var(--ink);
+        cursor: pointer;
+    }
+    .nav {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        right: 0;
+        background: var(--paper);
+        padding: 22px 6% 28px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+        border-bottom: 1px solid var(--line);
+    }
+    .nav.open {
+        display: flex;
+    }
+    .nav-cta {
+        text-align: center;
+    }
+    .hero {
+        padding: 65px 7% 65px;
+        grid-template-columns: 1fr;
+        gap: 55px;
+    }
+    .hero-visual {
+        justify-self: center;
+        max-width: 420px;
+        width: 90%;
+    }
+    .hero-note {
+        margin-top: 38px;
+    }
+    .section {
+        padding: 78px 7%;
+    }
+    .about-grid,
+    .partnership-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+    .section-heading {
+        display: block;
+    }
+    .section-heading > p {
+        margin-top: 22px;
+    }
+    .content-cards {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        margin-top: 35px;
+    }
+    .content-card {
+        min-height: 250px;
+    }
+    .impact-band {
+        padding: 75px 7%;
+    }
+    .impact-inner {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+    .metrics,
+    .metrics-note {
+        grid-column: auto;
+    }
+    .contact-section {
+        padding: 70px 7% 25px;
+    }
+    .contact-bottom {
+        margin-top: 65px;
+        gap: 14px;
+        flex-wrap: wrap;
+    }
+    .footer {
+        padding: 15px 7%;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+}
+/* =========================================
+   16. MOBILE RESPONSIVENESS
+========================================= */
+@media (max-width: 460px) {
+    .announcement {
+        font-size: 8px;
+        letter-spacing: 1.3px;
+    }
+    .brand-name {
+        font-size: 9px;
+    }
+    .hero {
+        padding-top: 55px;
+    }
+    h1 {
+        font-size: 49px;
+    }
+    .hero-actions {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 18px;
+    }
+    .portrait-frame {
+        height: 370px;
+    }
+    .floating-card {
+        left: -13px;
+        bottom: 68px;
+        padding: 13px;
+    }
+    .metrics {
+        gap: 10px;
+    }
+    .metrics strong {
+        font-size: 28px;
+    }
+    .metrics span {
+        font-size: 7px;
+        letter-spacing: 1px;
+    }
+    .contact-section h2 {
+        font-size: 47px;
+    }
+}
